@@ -56,7 +56,7 @@ GPIO_PinWrite(LED,HIGH); // Make all the Port pin as high DELAY_ms(100); GPIO_Pi
 
  
 # Output:
-<img width="438" height="594" alt="image" src="https://github.com/user-attachments/assets/232c0b85-a134-4e83-aa0b-e5987e292447" />
+<img width="1077" height="1461" alt="image" src="https://github.com/user-attachments/assets/47266ced-0008-4b46-9af7-c1b5fa561a20" />
 
 
 RESULT:
